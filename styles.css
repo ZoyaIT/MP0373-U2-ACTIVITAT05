@@ -1,0 +1,103 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 30px;
+}
+
+section {
+    margin: 0 auto 40px auto;
+    padding: 20px;
+    max-width: 300px;
+}
+
+#tasca1 {
+    border: 10px solid rgb(32, 66, 200);
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.quadres {
+    display: grid;
+    grid-template-columns: repeat(3, 80px);
+    grid-template-rows: repeat(2, 80px);
+    gap: 10px;
+    justify-content: center;
+}
+
+.box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 26px;
+    font-weight: bold;
+    color: white;
+    border-radius: 6px;
+}
+
+.red { background: red; }
+.blue { background: blue; }
+.green { background: green; }
+.orange { background: orange; }
+.yellow { background: gold; color: black; }
+.purple { background: purple; }
+
+/* #crear {
+    padding: 10px 20px;
+    font-size: 18px;
+    cursor: pointer;
+    margin-bottom: 15px;
+} */
+
+
+
+
+
+
+
+
+#tasca2 { 
+       background-color: rgb(189, 220, 231); 
+       padding: 20px; 
+       border-radius: 10px; 
+       max-width: 300px; 
+       margin: 0 auto; 
+       box-shadow: 0 0 10px rgba(0,0,0,0.1); 
+    } 
+#crear { 
+    background-color: #28a745; 
+    color: white; 
+    font-size: 18px; 
+    padding: 12px 24px; 
+    border: none; 
+    border-radius: 6px; 
+    cursor: pointer; 
+    margin-bottom: 20px; 
+} 
+#crear:hover { 
+    background-color: #218838; 
+} 
+/* #llista { 
+    
+    /* background-color: rgb(237, 229, 219); */
+
+.element { 
+    background-color: #decece; 
+    margin: 10px 0; 
+    padding: 12px; 
+    border-radius: 6px; 
+    font-size: 16px;
+}
+
+.imatge-container {
+    margin-bottom: 20px;
+}
+
+img {
+    width: 220px;
+    height: auto;
+}
+
